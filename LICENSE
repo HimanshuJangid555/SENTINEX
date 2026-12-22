@@ -1,0 +1,22 @@
+HJ SENTINEX — End-User Binary Distribution License
+
+Copyright (c) 2026 HJ. All rights reserved.
+
+This repository provides compiled binary setup packages and installers for
+HJ SENTINEX ("Software"). This is proprietary software; source code is NOT
+open-sourced or included in this distribution.
+
+Permitted Use:
+- You may download and install the Software for authorized security assessments
+  on systems, domains, applications, and codebases that you own or have
+  explicit written authorization to assess.
+
+Restrictions:
+- You may not redistribute, decompile, reverse-engineer, sell, or publish the
+  Software or claim authorship of HJ SENTINEX.
+- Use of this Software against unauthorized third-party targets is strictly
+  prohibited.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
